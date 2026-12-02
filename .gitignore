@@ -1,0 +1,37 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Simulation & synthesis temporary outputs
+*.vcd
+*.fst
+*.ghw
+*.vvp
+*.wlf
+*.wdb
+*.jou
+xsim.dir/
+simv
+simv.daidir/
+obj_dir/
+
+# Local experiment / synthesis outputs & packaging artifacts
+/results/
+build/
+dist/
